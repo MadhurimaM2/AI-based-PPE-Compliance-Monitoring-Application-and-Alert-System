@@ -1,0 +1,22 @@
+# Python 3.10
+#
+# Python dependencies for the backend, frontend, notebooks, and tests.
+# Jetson-specific packages are documented separately below.
+
+ultralytics==8.3.0
+streamlit==1.65.0
+Pillow
+numpy
+pandas
+matplotlib
+pytest
+ipython
+
+# Platform-managed dependencies:
+# PyTorch 2.3.0 - use the compatible Jetson installation
+# OpenCV 4.11.0 - use the working Jetson/container build
+# FFmpeg - install as a system executable
+
+# Environment:
+# Docker: nvcr.io/nvidia/l4t-ml:r36.2.0-py3
+# Conda: jetson_ppe_dev

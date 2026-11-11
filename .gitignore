@@ -1,0 +1,87 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# YOLO / ML outputs
+# =========================
+runs/
+wandb/
+weights/
+checkpoints/
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# =========================
+# Data
+# =========================
+data/raw/
+data/processed/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Windows
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# Docker local files
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Python packaging
+# =========================
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+frontend/PPE Monitoring App Demo.mp4
+Data 690 Project 1 Frontend Demo.pptx
