@@ -234,12 +234,12 @@ https://drive.google.com/file/d/194v9_cgt5vLNYFJjP0oauoRxRDhMUtAP/view?usp=drive
 <table>
   <tr>
     <td width="50%">
-      <img src="images/annotated_video.gif" width="100%">
-      <p align="center">YOLO-Based PPE Detection in Video</p>
+      <img src="images/annotated_video.png" width="100%">
+      <p align="center">Annotated Video with Monitoring Zone</p>
     </td>
     <td width="50%">
       <img src="images/video_alerts.png" width="100%">
-      <p align="center">Annotated Video with Monitoring Zone</p>
+      <p align="center">Monitoring Results and Generated Alerts</p>
     </td>
   </tr>
 </table>
