@@ -186,6 +186,65 @@ Watch the complete demonstration of the AI-Based PPE Compliance Monitoring Appli
 
 https://drive.google.com/file/d/194v9_cgt5vLNYFJjP0oauoRxRDhMUtAP/view?usp=drive_link 
 
+
+## Application Screenshots
+
+### 1. Dashboard
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="images/dashboard_image_metrics.png" width="100%">
+      <p align="center">Image Monitoring Dashboard</p>
+    </td>
+    <td width="50%">
+      <img src="images/dashboard_image_activity.png" width="100%">
+      <p align="center">Recent Image Inspection Activity</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="images/dashboard_video_metrics.png" width="100%">
+      <p align="center">Video Monitoring Dashboard</p>
+    </td>
+    <td width="50%">
+      <img src="images/dashboard_video_activity.png" width="100%">
+      <p align="center">Recent Video Monitoring Activity</p>
+    </td>
+  </tr>
+</table>
+
+### 2. Image Inspection
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="images/image_inspection.png" width="100%">
+      <p align="center">Original and Annotated Image</p>
+    </td>
+    <td width="50%">
+      <img src="images/detection_details.png" width="100%">
+      <p align="center">Detection Details and Confidence Scores</p>
+    </td>
+  </tr>
+</table>
+
+### 3. Video Monitoring
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="images/annotated_video.gif" width="100%">
+      <p align="center">YOLO-Based PPE Detection in Video</p>
+    </td>
+    <td width="50%">
+      <img src="images/video_alerts.png" width="100%">
+      <p align="center">Annotated Video with Monitoring Zone</p>
+    </td>
+  </tr>
+</table>
+
+
 ## Known Limitations
 
 - Detection accuracy depends on the pretrained model, confidence threshold, video quality, lighting, visibility, and camera angle.
